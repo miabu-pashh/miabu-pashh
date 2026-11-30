@@ -4,9 +4,10 @@
 
 - I'm Mahaboob Pasha Mohammad (Maibu Pashh), a Software engineering graduate from SLU. Also I hold bachelors in Mechanical Engineering. The brain has Science and Software combined 😂.
 - I build end-to-end products: React/React Native frontends, Node/Express backends, Postgres/Prisma, and AI assistants.
+- I currently work as Lead Software Engineer with specialization in Automation QA testing as well.
 - Interests: Full-stack development, Java, React, AI automation, Latex tooling, cross-device utilities, offline-first apps, data viz.
 - M.S. Software Engineering (Saint Louis University) — GPA 3.9
-- Bryan/College Station, TX (open to relocate)
+- St Louis, MO (open to relocate)
 
 ---
 
